@@ -1,0 +1,26 @@
+version: "3.8"
+
+services:
+  nginx-frontend:
+    image: nginx:alpine
+    volumes:
+      - ${CONFIG}/public:/usr/share/nginx/html
+    ports:
+      - "80:80"
+    networks:
+      - portal-network
+
+  node-backend:
+    image: node:14-alpine
+    WORKDIR: /app
+    volumes:
+      - ${CONFIG}/server:/app
+    command: sh -c "npm install && node server.js"
+    ports:
+      - "3000:3000"
+    networks:
+      - portal-network
+
+networks:
+  portal-network:
+    driver: bridge

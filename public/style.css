@@ -1,0 +1,96 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: sans-serif;
+  background-color: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+.card {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+  flex-grow: 1;
+}
+.logo-container {
+  padding: 20px 0;
+}
+.logo {
+  width: 100px;
+}
+.title {
+  font-size: 1.5em;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #333;
+}
+.subtitle {
+  font-size: 0.9em;
+  color: #666;
+  margin-bottom: 20px;
+}
+.formulario-grupo {
+  text-align: left;
+  margin-bottom: 15px;
+}
+.formulario-grupo label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 0.9em;
+  color: #555;
+}
+.formulario-grupo input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+.checkbox-group {
+  text-align: left;
+  margin-bottom: 20px;
+  font-size: 0.8em;
+}
+.checkbox-group a {
+  color: #b78513;
+  text-decoration: none;
+}
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #b78513;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+button:hover {
+  background-color: #b78513;
+}
+.language-select {
+  text-align: left;
+  font-size: 0.8em;
+  color: #888;
+  margin-bottom: 10px;
+}
+@media (max-width: 480px) {
+  body {
+    padding: 10px;
+  }
+  .card {
+    padding: 15px;
+  }
+  .logo {
+    width: 80px;
+  }
+}
